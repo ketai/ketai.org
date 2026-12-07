@@ -15,17 +15,17 @@ To download and install the latest version for the library, follow the instructi
 
 <hr>
 
-#### [<i class="fa fa-download"></i> Manually Install the Latest Version ](http://ketailibrary.org/ketai.zip)
+#### [<i class="fa fa-download"></i> Manually Install the Latest Version ](/ketai.zip)
 1. Navigate to the Processing sketchbook folder.
 
 2. Go to libraries
 
-3. Download the ketai library [zip file](http://ketailibrary.org/ketai.zip). 
+3. Download the ketai library [zip file](/ketai.zip). 
 
 4. Extract the contents of the zip file into your libraries folder.
 
 <div class="hover_img">
-	<a href="http://ketailibrary.org/ketai.zip">
+	<a href="/ketai.zip">
 		<img src="ketai_bw.png" class="top">
 		<img src="ketai_color.png" class="bottom">
 	</a>
